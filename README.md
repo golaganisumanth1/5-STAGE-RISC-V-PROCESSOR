@@ -28,10 +28,10 @@ Stage  Description
 
 ## Technology Stack
 
-- **HDL: Verilog
-- **Simulation: Siemens Questa / ModelSim
-- **Development: Visual Studio Code
-- **Version Control: Git and GitHub
+- HDL: Verilog
+- Simulation:  ModelSim
+- Development: Visual Studio Code
+- Version Control: Git and GitHub
 
 ## Project Objectives
 
