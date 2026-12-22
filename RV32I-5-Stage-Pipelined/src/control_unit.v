@@ -155,7 +155,7 @@ begin
         10'b0100000101: alu_op = 4'b1001;
         10'b0000000010: alu_op = 4'b1000;
         10'b0000000011: alu_op = 4'b1010;
-
+        10'b0000001100: alu_op = 4'b0101;   
         default: alu_op = 4'b0000;
 
         endcase
