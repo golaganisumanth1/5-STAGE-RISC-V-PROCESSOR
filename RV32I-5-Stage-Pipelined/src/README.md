@@ -20,4 +20,4 @@ Verilog source files for the pipelined RV32I processor.
 ## Notes
 
 - Misaligned loads return zero and misaligned stores are ignored.
-- Update the module names above to match your files.
+
